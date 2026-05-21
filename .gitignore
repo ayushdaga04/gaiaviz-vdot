@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv/
+venv/
+
+# GaiaViz binaries (too large / Windows-only executables)
+*.dll
+*.exe
+*.bat
+vcredist_*.exe
+
+# Large data files (GitHub 100MB limit)
+data/gaia_2025-02-02_app/User/SDG/
+
+# Screenshots (binary image files)
+*.tiff
+*.tif
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.log

@@ -1,0 +1,9 @@
+install.txt 2024-09-26
+
+Generally you can just unzip and run the app (without any install).
+
+Typically, you will need to explicitly authorize the app
+when prompted by a MS Windows security warning dialog.
+
+Also, some Windows systems will report a missing 'MSVCR120.dll'
+in which case, install 'vcredist_x86.exe' located with the app.

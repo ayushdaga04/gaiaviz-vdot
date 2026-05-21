@@ -1,0 +1,6 @@
+gaia_bluefish444.txt 2024-02-08
+
+---------------------------------------------------------------
+
+We support Bluefish444 video capture devices, which support
+QUADRO GPU + SYNC II for ultra-low-latency video via GPUdirect!
